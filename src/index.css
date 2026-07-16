@@ -1,0 +1,51 @@
+:root {
+  /* Paleta oficial — Manual de logo Sumaq Park */
+  --beige: #f2ebdf;
+  --burgundy: #6d1831;
+  --fire: #da6b41;
+  --magenta: #991c46;
+  --corn: #eec481;
+  --gold: #f7b454;
+  --ink: #2a1218;
+
+  --font-display: 'Bebas Neue', 'Arial Narrow', Impact, sans-serif;
+  --font-body: 'Outfit', 'Segoe UI', sans-serif;
+
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--ink);
+  background: var(--beige);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--beige);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}

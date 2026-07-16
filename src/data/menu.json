@@ -1,0 +1,1658 @@
+[
+  {
+    "categoria": "PICARONES",
+    "subcategoria": null,
+    "nombre": "PICARONES",
+    "descripcion": null,
+    "precio": 14.0,
+    "imagen": "https://larepublica.cronosmedia.glr.pe/migration/images/4MEE67QARFCKFESKCEI5F35QPA.jpg"
+  },
+  {
+    "categoria": "PICARONES",
+    "subcategoria": null,
+    "nombre": "PICARONCITOS",
+    "descripcion": null,
+    "precio": 15.0,
+    "imagen": "https://media-cdn.tripadvisor.com/media/photo-s/0a/49/68/4d/picaroncitos.jpg"
+  },
+  {
+    "categoria": "PICARONES",
+    "subcategoria": null,
+    "nombre": "PICARON DE CHÍA",
+    "descripcion": null,
+    "precio": 15.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREt8XtR40F1Fwitzf0zEePDNWFHsZ1c8Vxp-BUY5GWn3FyJH5t9aP_68CB&s=10"
+  },
+  {
+    "categoria": "PICARONES",
+    "subcategoria": null,
+    "nombre": "PICARONCITO DE CHÍA",
+    "descripcion": null,
+    "precio": 18.0,
+    "imagen": "https://sumaqpark.es/wp-content/uploads/elementor/thumbs/Picaroncitos-de-chia-r583mtexirznb55co28qq5ed5q4q1d754sppv5u87k.webp"
+  },
+  {
+    "categoria": "PICARONES",
+    "subcategoria": null,
+    "nombre": "PICARON DE CHOCOLATE",
+    "descripcion": null,
+    "precio": 15.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS87L8Jy3Lr51Qeq_kaGV7V9IXwck_EUBBWEEX1Lagu1fJpngbjMFTZSZY&s=10"
+  },
+  {
+    "categoria": "PICARONES",
+    "subcategoria": null,
+    "nombre": "PICARONCITO DE CHOCOLATE",
+    "descripcion": null,
+    "precio": 18.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTThuCzCZE7z15oAWY3HsLJiiTSRyeYzG2KVuK9XIm09wtoz8OsBDVin48&s=10"
+  },
+  {
+    "categoria": "MAZAMORRAS",
+    "subcategoria": null,
+    "nombre": "ARROZ CON LECHE",
+    "descripcion": null,
+    "precio": 8.5,
+    "imagen": "https://www.bekiacocina.com/images/cocina/0000/96-c.jpg"
+  },
+  {
+    "categoria": "MAZAMORRAS",
+    "subcategoria": null,
+    "nombre": "MAZAMORRA MORADA",
+    "descripcion": null,
+    "precio": 8.5,
+    "imagen": "https://www.comida-peruana.com/base/stock/Recipe/mazamorra-morada/mazamorra-morada_web.jpg.webp"
+  },
+  {
+    "categoria": "MAZAMORRAS",
+    "subcategoria": null,
+    "nombre": "CLÁSICO (MAZAMORRA + ARROZ CON LECHE",
+    "descripcion": null,
+    "precio": 9.0,
+    "imagen": "https://peru.info/archivos/publicacion/136-imagen-134522172020.jpg"
+  },
+  {
+    "categoria": "MAZAMORRAS",
+    "subcategoria": null,
+    "nombre": "MAZAMORRA DE DURAZNO (V - S- D)",
+    "descripcion": null,
+    "precio": 9.0,
+    "imagen": "https://endulzateperu.com/assets/images/mazamorra-de-durazno_800x534.webp"
+  },
+  {
+    "categoria": "MAZAMORRAS",
+    "subcategoria": null,
+    "nombre": "ARROZ ZAMBITO (V - S - D)",
+    "descripcion": null,
+    "precio": 9.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqXHTBXedPbOLj9zRuWKyB4YmPspYOeYveOg3y40GCl6ve6evmd3B0l0I&s=10"
+  },
+  {
+    "categoria": "MAZAMORRAS",
+    "subcategoria": null,
+    "nombre": "MAZAMORRA DE CALABAZA ( V-S -D)",
+    "descripcion": null,
+    "precio": 9.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoxuEWQ0GTfuc3Ha-VBCzzQ0vA_grD9eb97BHFVIPdP3gu5fa2BTYh4EmW&s=10"
+  },
+  {
+    "categoria": "PONCHE DE MANÍ",
+    "subcategoria": null,
+    "nombre": null,
+    "descripcion": "Ponche de maní y ajonjolí, elaborado de forma artesanal en el Valle del Mantaro con textura cremosa y aroma intenso",
+    "precio": 10.0,
+    "imagen": "https://i.pinimg.com/736x/ba/14/69/ba1469b01b8ed96b77489b30937cc609.jpg"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "CLÁSICOS",
+    "nombre": "ANTICUCHO DE CORAZÓN 3 PALITOS",
+    "descripcion": null,
+    "precio": 31.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFA2grcWt4UBqrGLr2C7fWPvtWDliRtF9wWhxXX12SbOVquc0PbXurfvY&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "CLÁSICOS",
+    "nombre": "ANTICUCHO DE CORAZÓN 4 PALITOS",
+    "descripcion": null,
+    "precio": 35.0,
+    "imagen": "https://perudelights.com/wp-content/uploads/2013/01/Anticuchos1.jpg"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "CLÁSICOS",
+    "nombre": "ANTICUCHO DE POLLO 3 PALITOS",
+    "descripcion": null,
+    "precio": 33.0,
+    "imagen": "https://tiptop.com.pe/wp-content/uploads/2025/12/anticucho-de-pollo.webp"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "CLÁSICOS",
+    "nombre": "ANTICUCHO DE POLLO 4 PALITOS",
+    "descripcion": null,
+    "precio": 37.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDknNNI93o8pnnjgncPtEkRYIj17-xKGahfB9K4iYjH3a5ufzQ7nctmjA&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "MIXTOS",
+    "nombre": "2 PALITOS DE CORAZÓN + 2 PALITOS DE POLLO",
+    "descripcion": null,
+    "precio": 36.9,
+    "imagen": "https://www.shutterstock.com/image-photo/anticuchos-papas-accompanied-by-salad-260nw-1891637209.jpg"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "MIXTOS",
+    "nombre": "2 PALITOS DE CORAZÓN + PANCITA",
+    "descripcion": null,
+    "precio": 36.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROBCcGSFx0AtHup0RddMb97-kfQqKFjyfzZPVDkRL5kswkFMwJeth7VMtp&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "MIXTOS",
+    "nombre": "2 PALITOS DE CORAZÓN + MOLLEJITA",
+    "descripcion": null,
+    "precio": 36.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkFuW-629uUt6jyXLgPfU6HOkK3jjWNkKmacCYSpC7o5FWIHZSiWVBoAU&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "MIXTOS",
+    "nombre": "2 PALITOS DE CORAZÓN + CHONCHOLÍ",
+    "descripcion": null,
+    "precio": 36.9,
+    "imagen": "https://foodsited.wordpress.com/wp-content/uploads/2016/11/wp-1479958585612.jpg?w=1000"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "MIXTOS",
+    "nombre": "2 PALITOS DE CORAZÓN + CHORIZO",
+    "descripcion": null,
+    "precio": 39.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV0h5hiv4dQepiSXqgvreI1M09FuCgFjFkvYvktrxwE5PLjw7kP_GdYQU&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "MIXTOS",
+    "nombre": "MOLLEJITA + PANCITA",
+    "descripcion": null,
+    "precio": 32.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXttUXDkcQ8eS2EmuAHbXEDleY7-JzDvxlvr81jytrnJvM4xAbpW7tai7Q&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "MIXTOS",
+    "nombre": "MOLLEJITA + CHONCHOLÍ",
+    "descripcion": null,
+    "precio": 32.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTiuN0MvB1J2AFLItN4LyjoBaEOBDZyFuT0de3noXepV_FezX8Uowo4vRs&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "MIXTOS",
+    "nombre": "MOLLEJITA + RACHI",
+    "descripcion": null,
+    "precio": 32.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgDK2ImwuRRZtOHB573rwtM7rdOhRtfRj613t1GOlIMuw_8PN6MrPiWVw&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "MIXTOS",
+    "nombre": "PANCITA + CHONCHOLÍ",
+    "descripcion": null,
+    "precio": 32.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEF6RC25cSEoZpaUcHMbbTADoB7Sn-SJbqUDx76qpal6X73VPQ3W3cHuAZ&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "TRIPLES",
+    "nombre": "2 PALITOS DE ANTICUCHO + PANCITA + MOLLEJITA",
+    "descripcion": null,
+    "precio": 39.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjU3rj8m_CjDNbRAYr7FqKm_e6UWo2SXYOEQaAQQB_5B7GJC6EXnBJXcl6&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "TRIPLES",
+    "nombre": "2 PALITOS DE ANTICUCHO + PANCITA + CHONCHOLÍ",
+    "descripcion": null,
+    "precio": 39.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCdMlxrdRwFkYPkcSpIgwoqaI6umoA9yl6Iw1yFLY8FXl6J0LVeSn_Pk4&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "TRIPLES",
+    "nombre": "2 PALITOS DE ANTICUCHO + MOLLEJITA + CHONCHOLÍ",
+    "descripcion": null,
+    "precio": 39.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZexUV6C8V4e1kDLYKBcyQTNuqUfAYqLmcUD9LgyrykmQHL6SLTK__6VE&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "TRIPLES",
+    "nombre": "2 PALITOS DE ANTICUCHO + PANCITA + CHORIZO",
+    "descripcion": null,
+    "precio": 39.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdS2bfYmtYR3iWR7Zneyi45tGzFpZ3rKu_CiQ-3o66jSvc64MUBDfcMHk&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "TRIPLES",
+    "nombre": "RACHI + MOLLEJITA + CHONCHOLÍ",
+    "descripcion": null,
+    "precio": 35.9,
+    "imagen": "https://foodsited.wordpress.com/wp-content/uploads/2016/11/wp-1479958585612.jpg"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "TRIPLES",
+    "nombre": "PANCITA + MOLLEJITA + CHORIZO",
+    "descripcion": null,
+    "precio": 35.9,
+    "imagen": "https://media-cdn.tripadvisor.com/media/photo-s/15/5d/a4/0d/don-guillermo-empezo.jpg"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "A LO SUMAQ PARK",
+    "nombre": "2 PALITOS DE ANTICUCHO + PANCITA + MOLLEJITA + CHONCHOLÍ",
+    "descripcion": null,
+    "precio": 45.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToyCgweSKkqXEMVYZy-rJGMWGSvypNx-ELdeX-z1LFVtnxV5thlVgO2JOh&s=10"
+  },
+  {
+    "categoria": "ANTICUCHOS",
+    "subcategoria": "FAMILIAR",
+    "nombre": "2 PALITOS DE ANTICUCHO DE CORAZÓN + PANCITA + MOLLEJITA (CHONCHOLÍ) + 1/2 FILETE DE POLLO + CHORIZO (BRAEDT)",
+    "descripcion": null,
+    "precio": 68.0,
+    "imagen": "https://i.pinimg.com/736x/9a/ab/94/9aab94e2518c50ea3d7d281796695900.jpg"
+  },
+  {
+    "categoria": "ANTOJITOS CRIOLLOS",
+    "subcategoria": "PARA PICAR Y COMPARTIR",
+    "nombre": "CHAMPIÑONES A LA PARRILLA",
+    "descripcion": null,
+    "precio": 20.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-eSAqxT9ixp0lR9rYXlotHiAGV2l2ExX584ZbtufUt5T1_eFUr7w6qnBD&s=10"
+  },
+  {
+    "categoria": "ANTOJITOS CRIOLLOS",
+    "subcategoria": "PARA PICAR Y COMPARTIR",
+    "nombre": "MORCILLA",
+    "descripcion": null,
+    "precio": 25.0,
+    "imagen": "https://imagenes.elpais.com/resizer/v2/H5IMMVN6XZFH5AQZPAAFCYKZ3M.jpg?auth=93263a8f0db3d94eaa54e97492f2b64f3974321600124697a4238e18520a5fe0&width=1960&height=1470&smart=true"
+  },
+  {
+    "categoria": "ANTOJITOS CRIOLLOS",
+    "subcategoria": "PARA PICAR Y COMPARTIR",
+    "nombre": "CHONCHOLÍ",
+    "descripcion": null,
+    "precio": 28.0,
+    "imagen": "https://jameaperu.com/assets/images/choncholi_800x534.webp"
+  },
+  {
+    "categoria": "ANTOJITOS CRIOLLOS",
+    "subcategoria": "PARA PICAR Y COMPARTIR",
+    "nombre": "PANCITA",
+    "descripcion": null,
+    "precio": 29.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbjgawbWPhqFQWh3cYm2x3PmafyerYyZSr7mdhNXyFEw&s=10"
+  },
+  {
+    "categoria": "ANTOJITOS CRIOLLOS",
+    "subcategoria": "PARA PICAR Y COMPARTIR",
+    "nombre": "RACHI",
+    "descripcion": null,
+    "precio": 28.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYvnqvR-OJzypp86NaRADTn5Pe0ebl2Gllp-3IgDwJSQ&s=10"
+  },
+  {
+    "categoria": "ANTOJITOS CRIOLLOS",
+    "subcategoria": "PARA PICAR Y COMPARTIR",
+    "nombre": "MOLLEJITA (POLLO)",
+    "descripcion": null,
+    "precio": 30.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBlXbBqaC2gCQrWj9byGVuxnNUzS6NEH5tagIGB_ooRo-A_9v_bPM0sxw&s=10"
+  },
+  {
+    "categoria": "ANTOJITOS CRIOLLOS",
+    "subcategoria": "PARA PICAR Y COMPARTIR",
+    "nombre": "MOLLEJITA (RES)",
+    "descripcion": null,
+    "precio": 30.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmo_4IsrblB3CVOC-d_cXLRRKQH_dcUMOmaoUlIP7Zdvopp0NIb1Vb7Wk&s=10"
+  },
+  {
+    "categoria": "ANTOJITOS CRIOLLOS",
+    "subcategoria": "PARA PICAR Y COMPARTIR",
+    "nombre": "RIÑONCITO DE RES",
+    "descripcion": null,
+    "precio": 30.0,
+    "imagen": "https://fabicarne.es/wp-content/uploads/2019/11/pinchosss.jpg"
+  },
+  {
+    "categoria": "ANTOJITOS CRIOLLOS",
+    "subcategoria": "PARA PICAR Y COMPARTIR",
+    "nombre": "CHORIZO ARTESANAL DE FINAS HIERBAS",
+    "descripcion": null,
+    "precio": 30.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9516x6v43nho1QKhrejg-anoidOXyxDGYg5OlmapjVm5VsRLVamyXy6bK&s=10"
+  },
+  {
+    "categoria": "SANDWICHS",
+    "subcategoria": null,
+    "nombre": "SANDWICHS DE CHORIZO",
+    "descripcion": null,
+    "precio": 14.0,
+    "imagen": "https://cdn-ilddihb.nitrocdn.com/MgqZCGPEMHvMRLsisMUCAIMWvgGMxqaj/assets/images/optimized/rev-cabea1b/www.goya.com/wp-content/uploads/2023/10/choripan-900x900.jpg"
+  },
+  {
+    "categoria": "SANDWICHS",
+    "subcategoria": null,
+    "nombre": "SANDWICHS DE POLLO",
+    "descripcion": null,
+    "precio": 18.5,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrPNDWemMdpBKFtTegcepQxAoQ-XBbr3Neg_cbGdZNDeYwd9Dbhsy8_fI&s=10"
+  },
+  {
+    "categoria": "SANDWICHS",
+    "subcategoria": null,
+    "nombre": "SANDWINCHS DE JAMÓN",
+    "descripcion": null,
+    "precio": 15.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzK4HlnyTcrz02EMi5YkY_WxvsNJDiTiCh1vmwKjPWJtAVAsAM5W5iXJdR&s=10"
+  },
+  {
+    "categoria": "TAMALES",
+    "subcategoria": null,
+    "nombre": null,
+    "descripcion": "Tamales Huancaínos elaborados con maíz del Valle del Mantaro, de textura firme y sabor aunténtico, preparados siguiendo técnicas artesanalese de la región",
+    "precio": 10.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqm9A120_5jmmnZU2YDsQVlz1qnCDfuA-eB5IxBuQc85Sxq5WPsVKhD0OE&s=10"
+  },
+  {
+    "categoria": "MONDONGO ESPECIAL",
+    "subcategoria": null,
+    "nombre": null,
+    "descripcion": "Solo los domingos",
+    "precio": 20.0,
+    "imagen": "https://www.recetasnestle.com.co/sites/default/files/styles/crop_article_banner_desktop_nes/public/2021-11/Recetas_1_Historia-de-la-sopa-de-mondongo-Colombiana_1200x500_3.jpg?itok=uyfg2L4A"
+  },
+  {
+    "categoria": "GUARNCIONES",
+    "subcategoria": null,
+    "nombre": "PORCIÓN DE CANCHA",
+    "descripcion": null,
+    "precio": 5.0,
+    "imagen": "https://abrechtblog.wordpress.com/wp-content/uploads/2017/03/cancha_serrana-e1490593227753-1.jpg?w=640"
+  },
+  {
+    "categoria": "GUARNCIONES",
+    "subcategoria": null,
+    "nombre": "PORCIÓN DE ENSALADA",
+    "descripcion": null,
+    "precio": 6.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLDK_tCIoe5J6QtXEAmjEhiYE8yQ3VWTScQQvZh8r0c3FOfLE__IOkS0&s=10"
+  },
+  {
+    "categoria": "GUARNCIONES",
+    "subcategoria": null,
+    "nombre": "PORCIÓN DE PAPA SANCOCHADA",
+    "descripcion": null,
+    "precio": 6.0,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/zp2kZCT4mjksbCbrv-2400-x.webp"
+  },
+  {
+    "categoria": "GUARNCIONES",
+    "subcategoria": null,
+    "nombre": "PORCIÓN DE PAPAS FRITAS (TRADICIONAL)",
+    "descripcion": null,
+    "precio": 8.0,
+    "imagen": "https://metroio.vtexassets.com/arquivos/ids/412048-800-auto?v=638278972104430000&width=800&height=auto&aspect=true"
+  },
+  {
+    "categoria": "GUARNCIONES",
+    "subcategoria": null,
+    "nombre": "PORCIÓN DE PAPAS FRITAS NATIVAS",
+    "descripcion": null,
+    "precio": 10.0,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/aTeDZaJfaEfCKFd4M-2400-x.webp"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "PROMOCIÓN ANTICUCHERA",
+    "descripcion": "2 Palitos de anticucho de corazón+ 1 vaso de chicha morada o jora",
+    "precio": 21.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi_kueLjqg9vlLHW4AlAysss0UzqxwYBJdkK9gq2VyAIpW8XRKRUYncYQ&s=10"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "COMBO LONCHE",
+    "descripcion": "Tamal especial + mazamorra clásica + café pasado",
+    "precio": 22.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4e7WiXaeo7sJkvWPpHIL6LXBwHUe_3nGC8ksjXkQ8hbhgFA3cXuLTaFA&s=10"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "COMBO PERSONAL",
+    "descripcion": "Sandwichs de jamón + ponche de maní",
+    "precio": 22.9,
+    "imagen": "https://www.lechedeflorida.com/file/267/IMG_1062.jpg"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "COMBO ANITCUCHO",
+    "descripcion": "2 Palitos de anticho de corazón + 1/2 porción de picaroncitos + vaso de chicha de jora",
+    "precio": 27.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvMAapoDehKS6ZYbaRWlI0h9A6BJyMKNXbh8meGH6xo1qh-a1FVHksPoxB&s=10"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "COMBO MIXTO",
+    "descripcion": "1 Palito de anticucho de pollo + 1 palito de anticucho de corazón + mazamorra clásica + vaso de chicha morada",
+    "precio": 32.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZIQUv9Bvr6jFsbAtTdh3FDRN-MLo8vxiZgdD5fnvUX4xSmwKN5kiYZDY&s=10"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "COMBO DUO",
+    "descripcion": "Anticucho a la SUMAR PARK (2 palittos de anticuchos de corazón + mollejita + choncholí + pancita) + medio litro de chicha morada + media porción de picarón",
+    "precio": 56.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqYJGQZUsLijs-S_m0FoImgmIhlyvSSR2Lo6pMobt8Ux1pVnAVw42_550&s=10"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "COMBO PARA DOS",
+    "descripcion": "Anticucho a la SUMAR PARK (2 palittos de anticuchos de corazón + mollejita + choncholí + pancita) + porción de picaron + chicha morada o jora",
+    "precio": 66.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSril7z8Ho1IhiMG_gYN-fpu7oTmjuomt_5dDVciaaxuLtq59X3cTJgq3w&s=10"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "COMBO FAMILIAR",
+    "descripcion": "2 Palitos de anticucho de corazón + molleja + chocholí + pancita + 1/2 filete de pollo + chorizo bread + gaseosa inka kola o coca cola 1.5 L",
+    "precio": 75.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxcPGkkbAhuovPSwFEU5BnT7RWVLI5kyQy2Zb8hha1f8DpiKpeJTJ9jHzL&s=10"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "COMBO CORTE MAESTRO URUGUAYO",
+    "descripcion": "Ojo de bife uruguayo 250gr + lomo fino nacional 250 gr + 2 chorizo de oxapampa",
+    "precio": 110.0,
+    "imagen": "https://circuitogastronomico.com/wp-content/uploads/2018/11/bife-tucson-en-baja.jpg"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "COMBO CORTE MAESTRO ARGENTINO",
+    "descripcion": "Bife de chorizo argentino 250gr + lomo fino nacional 250 gr + 2 chorizos de oxapampa",
+    "precio": 110.0,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/b3Cxb38j6HGJrHYQ5-300-x.webp"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "COMBO PARRILLERO CRIOLLO",
+    "descripcion": "Lomo fino 250 gr + bife vacío 250 gr + choncholí + mollejita (res)+ riñoncito (res) + chorizo + morzilla (100 gr)",
+    "precio": 135.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCpMPMfaCR-RVBL-DDkVMgQoswBskz5HchkgCaq2R828Bj_4yxwQ1l0uo&s=10"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "COMBO FUEGO Y SAZÓN",
+    "descripcion": "Chorizo de Oxapampa + Mocilla (100 gr) + Lomo Fino 250 gr + Bife Vacío 250 gr + Bife angosto 250 gr + choncholí + mollejita (res) + riñoncito (res) + anticucho 2 palitos",
+    "precio": 190.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF7Qrs63u9AfLtiKKv1UNuPqwB7rCq703zwsRs_FI2twds1jhfbT_bGJ0&s=10"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "COMBO GRAN PARRILLA ANDINA",
+    "descripcion": "Chorizo de Oxapampa + Mocilla (100 gr) + Lomo Fino 250 gr + Bife ancho 250 gr + Bife angosto 250 gr + entraña fina 250 gr + choncholí + mollejita (res) + rinoncito (res)",
+    "precio": 190.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5VzuoAsYbZ7O9xmThQIUm578vwJe3lZp0thDgcGyRbPp3QwVgGklyjv0&s=10"
+  },
+  {
+    "categoria": "COMBOS",
+    "subcategoria": null,
+    "nombre": "PARRILLADA A LO SUMAQ PARK",
+    "descripcion": "Filete de lomo fino 250gr + filete de pechuga de pollo 300 gr + chuleta de cerdo 300 gr + 4 palitos de anticucho + 1 chorizo + mixto (rachi + chocholí , mollejas) + 1 porción de picarón + 2 jarras de chicha morada + porción de papa + porción de mesada de casa",
+    "precio": 199.0,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/yEFmyw6vZwWgcxLf6-2400-x.webp"
+  },
+  {
+    "categoria": "PARRILLAS",
+    "subcategoria": null,
+    "nombre": "HÍGADO (AZADURA)",
+    "descripcion": null,
+    "precio": 30.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFP4BfGos36gUlovpcy9uqXQNtiW2w4JbT56vtlyjY_hLisqgjh5g3VtM&s=10"
+  },
+  {
+    "categoria": "PARRILLAS",
+    "subcategoria": null,
+    "nombre": "TRUCHA A LA PLACHA",
+    "descripcion": null,
+    "precio": 30.9,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/PnkEZgy47YWv7TJut-2400-x.webp"
+  },
+  {
+    "categoria": "PARRILLAS",
+    "subcategoria": null,
+    "nombre": "BISTECK A LO POBRE",
+    "descripcion": null,
+    "precio": 35.0,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/cqdXfog3vwjr268NT-1459-x.webp"
+  },
+  {
+    "categoria": "PARRILLAS",
+    "subcategoria": null,
+    "nombre": "CHURRASCO",
+    "descripcion": null,
+    "precio": 35.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzFnXw5vyp768hDa8HY9TSgUTpZjs5PFUV-o-Q2wiybJdHToBbkR7ub_Q&s=10"
+  },
+  {
+    "categoria": "PARRILLAS",
+    "subcategoria": null,
+    "nombre": "POLLO A LA PLANCHA",
+    "descripcion": null,
+    "precio": 36.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0dL76xYESyqFVSa80ixtUPJwvdpiEMHV8p1v8Ub-jmZvSGtVEll1ovu4&s=10"
+  },
+  {
+    "categoria": "PARRILLAS",
+    "subcategoria": null,
+    "nombre": "CHULETA A LA PLANCHA",
+    "descripcion": null,
+    "precio": 36.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWkPT1NmyEHHqhqx_dmxCB9LcYVm5vGQkYNAfgNgxrvrKjkzmpKsDU1MM&s=10"
+  },
+  {
+    "categoria": "PARRILLAS",
+    "subcategoria": null,
+    "nombre": "CHURRASCO MIXTURA",
+    "descripcion": "Churrasco + 1 palito de anticucho + chorizo + mote + papa + ensalada",
+    "precio": 45.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsOmVXrYjrHKd8HVfbhVsYItcBmXxbqW--80hGp-gwEdw8pgw8F21SwB1X&s=10"
+  },
+  {
+    "categoria": "PARRILLAS",
+    "subcategoria": null,
+    "nombre": "LOMO FINO",
+    "descripcion": null,
+    "precio": 55.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQV5Ohnhh0978pOrlvIWRo03F6zPW5mlYkxjhDG3RIhfGm9Z142I6f1qY&s=10"
+  },
+  {
+    "categoria": "PARRILLAS",
+    "subcategoria": null,
+    "nombre": "COSTILLA A LA BBQ",
+    "descripcion": null,
+    "precio": 60.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXh0gHvt1NW8eaobuEy317ukUsIklaslz5yhFzcvMGHv06q__GHQ-yddM&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "NACIONALES",
+    "nombre": "BIFE ANCHO 250GR",
+    "descripcion": null,
+    "precio": 55.0,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/Wfr8vXkBPxahuDG3q-2400-x.webp"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "NACIONALES",
+    "nombre": "BIFE ANGOSTO 250GR",
+    "descripcion": null,
+    "precio": 55.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaHI9b27DKLahnYXtmjJbEguK75iZ9I9h1GQnQWnToTw&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "NACIONALES",
+    "nombre": "LOMO FINO 250 GR",
+    "descripcion": null,
+    "precio": 55.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpbSpJ3wzZ5iSWT_muRtisKHSP45YK6Q5fGV3PFpNrEaXuH-w7u5zpOv1w&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "NACIONALES",
+    "nombre": "PICAÑA 250 GR",
+    "descripcion": null,
+    "precio": 60.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9GlbcQFC83jOQ0sIA60dK-TLkuvumTlUooyPsZjjqUEC9EgZ_YFMZyBYs&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "NACIONALES",
+    "nombre": "ENTRAÑA FINA 250 GR",
+    "descripcion": null,
+    "precio": 60.0,
+    "imagen": "https://carnicentro.com.pe/wp-content/uploads/2020/09/entrana-fina-3.jpg"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "NACIONALES",
+    "nombre": "ASADO DE TIRA 250 GR",
+    "descripcion": null,
+    "precio": 60.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsqjzaoKlNjrtTVmgnNvhIjksABw3nlvEeced1wtRalcrD-GvWcFkereQ&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "NACIONALES",
+    "nombre": "BIFE DE VACIO 250 GR",
+    "descripcion": null,
+    "precio": 75.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPs1_Uc3x2prCTjb1mdyb2Lzna-R49SIX-PAJ5PzLk7N_H50qGzxMPCEAg&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "ARGENTINOS",
+    "nombre": "LOMO FINO 250 GR",
+    "descripcion": null,
+    "precio": 60.0,
+    "imagen": "https://emofly.b-cdn.net/hbd_exvhac6ayb3ZKT/width:2048/plain/https%3A%2F%2Fstorage.googleapis.com%2Ftakeapp%2Fmedia%2Fcm33p531p00070clbdwtnbd91.jpg"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "ARGENTINOS",
+    "nombre": "BIFE ANCHO 250GR",
+    "descripcion": null,
+    "precio": 65.0,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/Wfr8vXkBPxahuDG3q-2400-x.webp"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "ARGENTINOS",
+    "nombre": "BIFE DE CHORIZO 250 GR",
+    "descripcion": null,
+    "precio": 65.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW8fFGqIpYizoWDBeTzqwBy4qYHRESRaYnGF4oGbdlpNZ-P0JyY9bhAoI&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "ARGENTINOS",
+    "nombre": "ASADO DE TIRA 250 GR",
+    "descripcion": null,
+    "precio": 65.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAuJvbM6YEQSHElA1I8obe2D0aQsW_ZJ3twbDzOrgavwkSbDBhNDw8pMY&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "ARGENTINOS",
+    "nombre": "PICAÑA 250 GR",
+    "descripcion": null,
+    "precio": 65.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_4SP0Pzwj0aqpHoEDw9lRta4Y4cLVLqKj0KL65qamUQp3UauJmRe-L1o8&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "ARGENTINOS",
+    "nombre": "ENTRAÑA FINA 250 GR",
+    "descripcion": null,
+    "precio": 70.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC4KxcROp9FGkDYpFTYsJ5ESde261ta-HS4qnibIF2x6kgNidltGD0TwQ&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "ARGENTINOS",
+    "nombre": "RIBEYE CERTIFICADO 250 GR",
+    "descripcion": null,
+    "precio": 85.0,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/7mLF2Japg5uQWBDGe-2400-x.webp"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "AMERICANO",
+    "nombre": "LOMO FINO 300 GR",
+    "descripcion": null,
+    "precio": 75.0,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/7mLF2Japg5uQWBDGe-2400-x.webp"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "AMERICANO",
+    "nombre": "RIBEYE 300 GR",
+    "descripcion": null,
+    "precio": 80.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToPYmf6-suip8rSicNmlQlSTqr-2-XTYY9q5Z22Ba-NHk-4FGz3jgpZ1UJ&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "AMERICANO",
+    "nombre": "ASADO DE TIRA 300 GR",
+    "descripcion": null,
+    "precio": 80.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-6XVy8b0vRFs4_vd_eCkA7sNyJuYOvBDxY4xZfURjCQ&s"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "AMERICANO",
+    "nombre": "ENTRAÑA FINA 300 GR",
+    "descripcion": null,
+    "precio": 80.0,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/L23BrZSqKy7aWSBSu-1000-x.webp"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "AMERICANO",
+    "nombre": "BABY BEEF 300 GR",
+    "descripcion": null,
+    "precio": 80.0,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/oRBxpyXcofm35xnBw-2400-x.webp"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "AMERICANO",
+    "nombre": "BIFE ANGOSTO 300 GR",
+    "descripcion": null,
+    "precio": 85.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJxP07je1xmYndKq7gpbnfCx9dQM2bWeoA45CIK5cgzmwCXTzyrqZp7CTe&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "AMERICANO",
+    "nombre": "PICAÑA",
+    "descripcion": null,
+    "precio": 85.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6QhSlWjy8Yx8RSHEdP7EKxHWDv_5M2lTaIg9RrcZTOn4i8LjC7NIKGl-X&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "AMERICANO",
+    "nombre": "BIFE DE VACIO 300 GR",
+    "descripcion": null,
+    "precio": 85.0,
+    "imagen": "https://metroio.vtexassets.com/arquivos/ids/412115-800-auto?v=638278973458270000&width=800&height=auto&aspect=true"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "URUGUAYOS",
+    "nombre": "BIFE ANGOSTO SUR MEAT",
+    "descripcion": null,
+    "precio": 55.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-0QuCO-LixDQVXmhR5EPpemVEVYnS3hk_7JMfOyrfsw&s=10"
+  },
+  {
+    "categoria": "CORTES",
+    "subcategoria": "URUGUAYOS",
+    "nombre": "BIFE ANCHO SUR MEAT",
+    "descripcion": null,
+    "precio": 60.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD9HQ1gTuKVRDjaKFo_5oGzPMs-YEWvmXQfL1h9WMTBDeg7OBtiRf9gVI&s=10"
+  },
+  {
+    "categoria": "POLLO A LA BRASA",
+    "subcategoria": null,
+    "nombre": "1/4 POLLO A LA BRASA",
+    "descripcion": null,
+    "precio": 20.0,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/WucYaNY6sTt2PdhxA-1080-x.webp"
+  },
+  {
+    "categoria": "PIZZAS",
+    "subcategoria": null,
+    "nombre": "HAWAINA FAMILIAR",
+    "descripcion": null,
+    "precio": 50.0,
+    "imagen": "https://www.papajohns.com.pe/media/catalog/product/p/i/pizza-hawaiana.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265&format=jpeg"
+  },
+  {
+    "categoria": "PIZZAS",
+    "subcategoria": null,
+    "nombre": "PEPERONI FAMILIAR",
+    "descripcion": null,
+    "precio": 50.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_JlQlkvfFIvUBq6HGJ7PcSkRnYZ1ew1nmPIYbXAjbIA&s=10"
+  },
+  {
+    "categoria": "PIZZAS",
+    "subcategoria": null,
+    "nombre": "AMERICANA FAMILIAR",
+    "descripcion": null,
+    "precio": 50.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0lQPgW_ZMAmGbxgrCsldY1kwL3Mxshsf1AWKDdZgDUC4jL9KPWBKlJAE&s=10"
+  },
+  {
+    "categoria": "PIZZAS",
+    "subcategoria": null,
+    "nombre": "SUMAQ PARK FAMILIAR",
+    "descripcion": null,
+    "precio": 50.0,
+    "imagen": "https://www.papajohns.com.pe/media/catalog/product/p/i/pizza-pepperoni.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=700&width=700&canvas=700:700&format=jpeg"
+  },
+  {
+    "categoria": "PIZZAS",
+    "subcategoria": null,
+    "nombre": "HAWAINA MEDIANA",
+    "descripcion": null,
+    "precio": 40.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4pc_iptC_ImAFy6NvPBSbLHF73RjUdroW-gn4rnuxcWAQgiS4jTRERVY&s=10"
+  },
+  {
+    "categoria": "PIZZAS",
+    "subcategoria": null,
+    "nombre": "PEPERONI MEDIANA",
+    "descripcion": null,
+    "precio": 40.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZayQW7CBEZR9T54jKWQLg44_QB-qxjg0HaJRMB5a8-aqAchbu50m2EnuQ&s=10"
+  },
+  {
+    "categoria": "PIZZAS",
+    "subcategoria": null,
+    "nombre": "AMERICANA MEDIANA",
+    "descripcion": null,
+    "precio": 40.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuk0NMIMPUFh4q2f5jZbLrv2-P2eJCTrhrgb_eSnCweGWBIDpDpuq9ht5w&s=10"
+  },
+  {
+    "categoria": "PIZZAS",
+    "subcategoria": null,
+    "nombre": "SUMAQ PARK MEDIANA",
+    "descripcion": null,
+    "precio": 40.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCJEeeZ1oipHQtcExnT09LuRzmw5-UkMbhV49z73U5GEM-KUS5DcIMQ6Bv&s=10"
+  },
+  {
+    "categoria": "PIZZAS",
+    "subcategoria": null,
+    "nombre": "POLLO A LA PIZAROLA",
+    "descripcion": null,
+    "precio": 40.0,
+    "imagen": "https://media-cdn.tripadvisor.com/media/photo-s/12/44/70/aa/pechuga-a-la-pizzarolla.jpg"
+  },
+  {
+    "categoria": "PASTAS",
+    "subcategoria": null,
+    "nombre": "FETUCHINI AL PESTO CON ANTICUCHOS",
+    "descripcion": null,
+    "precio": 40.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb4nrcA2xPY7DE9gEmTa4LVAAAsWthok3noW3bMJH3mBh5QXjviMurgEDK&s=10"
+  },
+  {
+    "categoria": "PASTAS",
+    "subcategoria": null,
+    "nombre": "FETUCHINI AL ALFREDO CON POLLO A LA PARRILLA",
+    "descripcion": null,
+    "precio": 38.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5x6CxhHw2n4Vy_u_Z3lkRSLDLSSG6qQF3lJIsPGPwoLJlG_r9v4cEn9Tv&s=10"
+  },
+  {
+    "categoria": "PASTAS",
+    "subcategoria": null,
+    "nombre": "FETUCHINI A LA HUACAINA CON LOMO SALTADO",
+    "descripcion": null,
+    "precio": 38.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIarRukvAQMrW0I18d8EGmsmiLC0ncz3E_ULoc5f0nMg&s=10"
+  },
+  {
+    "categoria": "PASTAS",
+    "subcategoria": null,
+    "nombre": "FETUCHINI A LA HUACAINA CON LOMO FINO",
+    "descripcion": null,
+    "precio": 45.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmamvwVUm0PxSPNEGWF6NLY7bAhBgHNS0QZBITVarZfQPo6Lzzi2jPki0&s=10"
+  },
+  {
+    "categoria": "LASAGÑA",
+    "subcategoria": null,
+    "nombre": "BOLOÑESA (CARNE Y QUESO)",
+    "descripcion": null,
+    "precio": 35.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0Heb27-zh8FQhgJ7y5xCzvqN3UlFNwc87GeTmr0kJuiY7DskIz4X6huc&s=10"
+  },
+  {
+    "categoria": "LASAGÑA",
+    "subcategoria": null,
+    "nombre": "SALSA ALFREDO (JAMOON Y QUESO)",
+    "descripcion": null,
+    "precio": 35.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY5xOVLiemcDAOfexDp8ejZkx3CK39tPEeWF9rYJJf6mWk5aGundCb0edy&s=10"
+  },
+  {
+    "categoria": "LASAGÑA",
+    "subcategoria": null,
+    "nombre": "CARNES,JAMÓN Y QUESO (3 SABORES)",
+    "descripcion": null,
+    "precio": 40.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ21qfIuQC-19r5XuLNUptSMcGHEfs0z8LjONAj1Fgga4uVxMgvQIIeu3jJ&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "NATURALES",
+    "nombre": "CHICHA MORADA VASO CHOPP",
+    "descripcion": null,
+    "precio": 6.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRweLL5PrlnY_5Q7nnjzmTMwsJOm2GCTemW5RRtSrUWYw&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "NATURALES",
+    "nombre": "CHICHA MORADA 1L",
+    "descripcion": null,
+    "precio": 19.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0Zai5InLHjl6m2srbuFTQirq39QvAQ_EL-sFp3PnLKNzW-e0JLsUvnp0&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "NATURALES",
+    "nombre": "CHICHA DE JORA VASO CHOPP",
+    "descripcion": null,
+    "precio": 5.5,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/EtuEbzWwKoWDfcjSc-2400-x.webp"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "NATURALES",
+    "nombre": "CHICHA DE JORA 1L",
+    "descripcion": null,
+    "precio": 16.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzRHa3pCqr9zUc4qLWW8Hc-OYeFTQRc7QoeUgpsU7eW9het5Z0qNy7pZo&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "NATURALES",
+    "nombre": "LIMONADA 1L",
+    "descripcion": null,
+    "precio": 19.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNthX7rQQjetb80YrzU0BOzTB274TMkcOjaeex-KWcAJ8IZt-GyJv7JDE&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "NATURALES",
+    "nombre": "LIMONADA ROSÉ 1L",
+    "descripcion": null,
+    "precio": 22.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTppQK7NHPU1nLEtO8yTnU8jNL4RLCUJ3wUOIbmrNtgVZEz4JNC_tNCIVLq&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "NATURALES",
+    "nombre": "LIMONADA FROZEN ROSÉ 1L",
+    "descripcion": null,
+    "precio": 25.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfocqE3lewOgxd2Nvcsjwx3DnhvYAs7NlIX3woXgdjJL_hp9CFYIZdfWo&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "NATURALES",
+    "nombre": "LIMONADA FROZEN 1L",
+    "descripcion": null,
+    "precio": 23.0,
+    "imagen": "https://brasaycarbon.pe/wp-content/uploads/2020/12/bebida-limonada-medio-litro.jpg"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "NATURALES",
+    "nombre": "MARACUYÁ 1L",
+    "descripcion": null,
+    "precio": 22.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4Wf8r5jZ_t-i6hxbbGGNebzIm2eEYar1R15aMiZUBDHRswAsFXG7k6cw&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "NATURALES",
+    "nombre": "MARACUYÁ FROZEN 1L",
+    "descripcion": null,
+    "precio": 23.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV5dS_xz4O7nfhAqkbaHIXgkauw_VBLGSAlMKD9uxNMhC4FaAVylndjw&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "GASEOSAS",
+    "nombre": "PERSONAL",
+    "descripcion": null,
+    "precio": 5.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtvXrOGz0ZwJdHxvqe_54-TkhYhYNoAMhqsTZ8MAi9I9KrusSjVYBDR2g&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "GASEOSAS",
+    "nombre": "PERSONAL 600ML",
+    "descripcion": null,
+    "precio": 7.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEi3CL09Zh18skrjajvcN6RM2CfgNrWjEia1xLSAvX-n7-tfsmt3pkKn-7&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "GASEOSAS",
+    "nombre": "GORDITA",
+    "descripcion": null,
+    "precio": 7.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0ZP8nZC1UuiJq5tB_-WfzDfebe-DHJq5FHDaaHZZyFIH2EAZhZL8XTNU&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "GASEOSAS",
+    "nombre": "INKA/COLA 1L",
+    "descripcion": null,
+    "precio": 11.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnktnJXNytZLI0YllaaiuUkB1-ME73gD2SRpcKfSPp1N_aZJFHCoF__xtK&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "GASEOSAS",
+    "nombre": "INKA/COLA 1.5 L",
+    "descripcion": null,
+    "precio": 13.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlzVackGBOyQcfX3WGw2eGBA37kJrXw0x9aeeTWnQaJo67UrZ7qqZU1h4&s=10"
+  },
+  {
+    "categoria": "REFRESCANTES",
+    "subcategoria": "GASEOSAS",
+    "nombre": "AGUA MINERAL SUMAQ PARK",
+    "descripcion": null,
+    "precio": 3.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7rqPMAz7k-QLdttvOMYVks6jXTtUUk5wBBpKpoATeDQ&s=10"
+  },
+  {
+    "categoria": "CALIENTES",
+    "subcategoria": "INFUSIONES",
+    "nombre": "MANZANILLA",
+    "descripcion": null,
+    "precio": 5.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT382jeSOqvsixgJ2XcpARn9RW0ebEWq6eIZiG642xz31jZxZLFbObNs4R&s=10"
+  },
+  {
+    "categoria": "CALIENTES",
+    "subcategoria": "INFUSIONES",
+    "nombre": "ANÍS",
+    "descripcion": null,
+    "precio": 5.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCreFJ90VeKz1LaHWTtt4mA6O7S-uSJfeoou6lq6a1KTS4TIvoqNzqdsm0&s=10"
+  },
+  {
+    "categoria": "CALIENTES",
+    "subcategoria": "INFUSIONES",
+    "nombre": "MACA",
+    "descripcion": null,
+    "precio": 5.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4243TJbOC0yr0PE0RpIABS6qHN_Ri8DPno3BWPcS3pP8JgVHHYeY6jMHI&s=10"
+  },
+  {
+    "categoria": "CALIENTES",
+    "subcategoria": "INFUSIONES",
+    "nombre": "TÉ",
+    "descripcion": null,
+    "precio": 5.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_j3gdEy5DdaQtqN4X1OaWCWJ4cGZrg6ZTnIk-ZARnNQ&s=10"
+  },
+  {
+    "categoria": "CALIENTES",
+    "subcategoria": "INFUSIONES",
+    "nombre": "JAZMÍN",
+    "descripcion": null,
+    "precio": 5.5,
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_830754-MPE79677999033_092024-O.webp"
+  },
+  {
+    "categoria": "CALIENTES",
+    "subcategoria": "CAFÉS",
+    "nombre": "CAFÉ PASADO",
+    "descripcion": null,
+    "precio": 8.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgFJhWuT2Al4l5j7krLUQPR3CBsqdEJX8UEu8_Ee61RO3hpECM74bZN2z0&s=10"
+  },
+  {
+    "categoria": "CALIENTES",
+    "subcategoria": "CAFÉS",
+    "nombre": "CAFÉ CON LECHE",
+    "descripcion": null,
+    "precio": 10.0,
+    "imagen": "https://i.blogs.es/421374/cafe-con-leche2/840_560.jpg"
+  },
+  {
+    "categoria": "CALIENTES",
+    "subcategoria": "CLÁSICOS",
+    "nombre": "LECHE",
+    "descripcion": null,
+    "precio": 9.5,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWwPvBJP7-6JHFy4nn5PNP93qXnydpDGWk5wI07drlzcavfQKEyvkeAAg&s=10"
+  },
+  {
+    "categoria": "CALIENTES",
+    "subcategoria": "CLÁSICOS",
+    "nombre": "LECHE CON MILO",
+    "descripcion": null,
+    "precio": 10.0,
+    "imagen": "https://www.milo.com.pe/sites/default/files/srh_recipes/9bd2cb4734712290bf1e9f2d4a4493c1.png"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (TAZA)",
+    "nombre": "NARANJITA CON RON",
+    "descripcion": null,
+    "precio": 17.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1TyxMsXT1LwrLR43tgQUFZ7ASQsB4QTqRuSHWwnyk8VHzPoG6K2t8378&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (TAZA)",
+    "nombre": "NARANJITA CON PISCO",
+    "descripcion": null,
+    "precio": 18.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3VDbvPpOBn-iMGajKGoIuqbrU5gUTSbazYVtc_PWv00jIWzim-vSYU6b1&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (TAZA)",
+    "nombre": "NARANJITA CON PISCO 4 GALLOS",
+    "descripcion": null,
+    "precio": 25.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdL8nfxEluewcK3ECK7S-3iUwsr1Ut68GLkzTWGFzwOVIgNo8DTKd475wS&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (TAZA)",
+    "nombre": "NARANJITA CON PISCO PORTON30",
+    "descripcion": null,
+    "precio": 30.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-a1JrlVsDthrp2S4oXytCY0obH293m1paykv2qNsu4rz8SOMM59wOu9U&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE NARANJA DE CASA 1/2 L",
+    "descripcion": null,
+    "precio": 27.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREKIkoHz8ccNklNkRv0EDri_gTFpUtqNRG4BJTckMhgUmwtXDeD-NI8UTe&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE PISCO 1/2 L",
+    "descripcion": null,
+    "precio": 27.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqLQ3wrGxxhE7_ntzXNUdiaH7KjGh_0HNIJ1uGZqt-ufI3mUPwFAstUxE&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE RON 1/2 L",
+    "descripcion": null,
+    "precio": 30.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTctVju3fjx9IAk79ZH8Gev99lkZFxq5fFBneosDx9Lv2oLIv1-5sj4hJ5&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE MUÑA 1/2 L",
+    "descripcion": null,
+    "precio": 27.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmcEzoCskWPpwh4XaQYM1S7nMhqJZQkBcpi3mWL5hZKXKgoyJfnYSzjcE&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE EUCALIPTO 1/2 L",
+    "descripcion": null,
+    "precio": 30.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1RhtrXH00f-u-drwaPWE5SSDinN09-Mh4IzGdtxO2BAHh7TzAQbrdGyo&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE UÑA DE GATO 1/2 L",
+    "descripcion": null,
+    "precio": 27.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIPsp-8iwjb8NSWuKs6Omz67Sb1Q8adm3Rl6D8Uj8Xumh3nDeoni8ByGg&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE MACA 1/2 L",
+    "descripcion": null,
+    "precio": 27.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShFwbkhegTEBet-TYOQRJtkOjFGRwE2WPb5_qc8nTTD7e7G1UKDkXzy8c&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE MENTA 1/2 L",
+    "descripcion": null,
+    "precio": 27.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0WEenhW4AlFfPBGjc1mU83az2kLis0ojnw8_Jp3OUwDNSNeXx7t0Eebyl&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE NARANJA CON PISCO 1/2 L",
+    "descripcion": null,
+    "precio": 27.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSkIbD-jXYmfMQW-Bj3EGmLV61qLsxFV_ZnipN0uklFXtk2-fy56ZxvYYO&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE WANKA (CHICHA DE JORA) 1/2 L",
+    "descripcion": null,
+    "precio": 27.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIVCEtsb3O4i6qRvYzDCqFWCNmSu1zsNcvvMcOM3wyst162QJsukKrUkR_&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE NARANJA DE CASA 1 L",
+    "descripcion": null,
+    "precio": 46.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYLXJLkPepYDP_wGeQ5NwLSmtlt3FslhwJ6uWKepsb9DrBRdql3RGgzzQ2&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE PISCO 1L",
+    "descripcion": null,
+    "precio": 46.0,
+    "imagen": "https://licoreria247.pe/wp-content/uploads/2022/06/PISCO-TORO-SANTO-4-LITROS-.jpg"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE RON 1L",
+    "descripcion": null,
+    "precio": 50.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWAvLwxyRuBhmj_cLN9GKietAJpDfHMxmQJHL1cE--Q_an4zx0yeGiyxo&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE MUÑA 1L",
+    "descripcion": null,
+    "precio": 46.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7J0chOkFS8rE9bex2vbztvM6ehNluprdPKnTj-Vga2g2eMklQga5r89A&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE EUCALIPTO 1L",
+    "descripcion": null,
+    "precio": 46.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7J0chOkFS8rE9bex2vbztvM6ehNluprdPKnTj-Vga2g2eMklQga5r89A&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE UÑA DE GATO 1L",
+    "descripcion": null,
+    "precio": 46.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyNwrc-0hpaCpLJiTbF2xeF9tLkgb07H-d3gYvvpbj8GaUyrmt9gZyCQ4&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE MACA 1L",
+    "descripcion": null,
+    "precio": 46.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0bBPC5Ano1ntXf36RFz738_inQJlaBNhmlDA1rL8e4v1UfH84gU8VEoK9&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE MENTA 1L",
+    "descripcion": null,
+    "precio": 46.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6CqD5OWB-Lyc-H4xmlg-c4vxH5b84NoF64FovSAdmIUt-Tx4Xzp3Cvic&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE NARANJA CON PISCO 1L",
+    "descripcion": null,
+    "precio": 50.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-anb8HEK5Qrv3kLF5Z2vfQ8dN57Dorraq9xyvKMtzcaR-gAfJPBabpNw&s=10"
+  },
+  {
+    "categoria": "CALIENTITOS",
+    "subcategoria": "CALIENTES (JARRA)",
+    "nombre": "CALIENTE DE WANKA (CHICHA DE JORA) 1L",
+    "descripcion": null,
+    "precio": 46.0,
+    "imagen": "https://inkagreen.eu/wp-content/uploads/2025/03/chicha-de-jora-b-600x628.jpg"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "MOJITO DE MUÑA",
+    "descripcion": null,
+    "precio": 16.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_3REMYUzAAv9WszgsQ2fOKLG5CiwpVHlpsG3suRjWinh7L52bbeTY5Ud1&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "CAPULÍ COLORADO",
+    "descripcion": null,
+    "precio": 16.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLwBnN8xgzq6bQdzqkuRTejwysHTnVCM8Mw65NWQmgx1EkH_BD06cG5fnB&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "ROCÍO DE SOL",
+    "descripcion": null,
+    "precio": 17.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7ue1hKgT0FhpNN8nLJo2XLPqR4FZ4zawVmaUUm3_MiFUoCV_jCiUD3GQ&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "MORADA SOUR",
+    "descripcion": null,
+    "precio": 16.99,
+    "imagen": "https://perudelights.com/wp-content/uploads/2017/07/pd.-Chicha-sour.jpg"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "DELEITE ANDINO",
+    "descripcion": null,
+    "precio": 17.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBfh5tOE5tF7irNxoqXaZiS5OVIvivJrWNzJYKqqkTYA&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "MOJITO CLÁSICO",
+    "descripcion": null,
+    "precio": 16.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-9CYFgMhSBwz-MER0ypp-kdqdZhbXT01LCtp8ug1Rx_kunY6coUofjE8&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "PISCO SOUR",
+    "descripcion": null,
+    "precio": 16.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwUce2fXxJusJWjU5TkfP2TqOy2_UhlCbMWGoMP_pTJA&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "PIÑA COLADA",
+    "descripcion": null,
+    "precio": 16.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAzK2Zrvztm6gBtwGxBrEoyEj4zpD8GJ9cabr8B9eekH0XsgmR3EH-oDaF&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "ALGARROBINA",
+    "descripcion": null,
+    "precio": 17.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc8tQ0wJyQ0fItP32mNOnhmMkJJ7OmdEZaobRi2UlnENndraOoC5yr344&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "CUBA LIBRE",
+    "descripcion": null,
+    "precio": 16.9,
+    "imagen": "https://es.inshaker.com/uploads/cocktail/hires/33/1629717664-%D0%9A%D1%83%D0%B1%D0%B0_%D0%BB%D0%B8%D0%B1%D1%80%D0%B5.jpg"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "NEGRONI",
+    "descripcion": null,
+    "precio": 19.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKziHizqlG81j9dd6QgGOLNwBB9M8OAafO0_Yheji1Zw&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "CHILCANO CLÁSICO",
+    "descripcion": null,
+    "precio": 16.9,
+    "imagen": "https://licoreriasunidas.pe/cdn/shop/articles/receta-chilcano-de-pisco.jpg?v=1762207542"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "MACHU PICCHU",
+    "descripcion": null,
+    "precio": 19.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSydCxQSk6RXtrDt15gQ00qB2RHCS6jxIHlAETz8mM4XaEx8nR--c6zlHc&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "MOJITO DE MARACUYÁ",
+    "descripcion": null,
+    "precio": 17.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUhejJHWMEfxql5AvNIDI0tTWehkTHTpvchLXD_9Egcg&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "PANTERA ROSA",
+    "descripcion": null,
+    "precio": 17.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjQVLvqEHo500Zn9xwWzFk-BB5wOD9NBvOWhKAhTMmefFu1DqRkJpQoDVX&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "LAGUNA AZUL",
+    "descripcion": null,
+    "precio": 17.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVwWFJmBZ3ryXx8pRgv9FMX8IqRCEZv6VWuhTNufqia818e7oBh-hX41A7&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "LUNA ROJA",
+    "descripcion": null,
+    "precio": 17.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD5XXmPg-pHXZQ3KlWB5sCr-VT7AnuBDvz6eyseFej075zLNBMPPxOSkeP&s=10"
+  },
+  {
+    "categoria": "COCTELES",
+    "subcategoria": null,
+    "nombre": "SANGRÍA 1 L",
+    "descripcion": null,
+    "precio": 30.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5RtBb1mR1T7xQGSVxJ8BMcZH8nma41jP1QEiXkc4vv65TRfxX1cZoLnun&s=10"
+  },
+  {
+    "categoria": "CERVEZAS",
+    "subcategoria": null,
+    "nombre": "PILSEN 330 ML",
+    "descripcion": null,
+    "precio": 14.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO7Sh3iUF132nsg78SJlDuLV2hFQAHT8AeYTRI-djVhC2AIPnZc_mgxnUG&s=10"
+  },
+  {
+    "categoria": "CERVEZAS",
+    "subcategoria": null,
+    "nombre": "CUSQUEÑA DE TRIGO 330 ML",
+    "descripcion": null,
+    "precio": 14.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpPo3A6VsNSl6fIqh_LjwLlw1Nw_L2MBDepEXadVb9UD7RxDvT_2Ei-vPV&s=10"
+  },
+  {
+    "categoria": "CERVEZAS",
+    "subcategoria": null,
+    "nombre": "CUSQUEÑA DORADA",
+    "descripcion": null,
+    "precio": 14.9,
+    "imagen": "https://tofuu.getjusto.com/orioneat-local/resized2/w9DXPMbvcWmFpy8Mz-2400-x.webp"
+  },
+  {
+    "categoria": "CERVEZAS",
+    "subcategoria": null,
+    "nombre": "WAYAYO:HIDROMIEL (ARTESANAL)",
+    "descripcion": null,
+    "precio": 15.9,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3lzWKLfPoZB7EdJPLMASSs0IfvcUx4ywWyKFo1L8GQ2kh142mwePImUoP&s=10"
+  },
+  {
+    "categoria": "CERVEZAS",
+    "subcategoria": null,
+    "nombre": "ANDINA: MORA (ARTESANAL)",
+    "descripcion": null,
+    "precio": 15.9,
+    "imagen": "https://shajacomercial.com/wp-content/uploads/2023/09/cerveza-shaman-ipa-300x300.webp"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "PERUANO",
+    "nombre": "TABARNERO ROSE SEMISECO",
+    "descripcion": null,
+    "precio": 35.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRq5Fn_dMmAiC0Z3_x_MkfntAp012fsrihTscUGF5uflfte8caTW1OHPI&s=10"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "PERUANO",
+    "nombre": "TABARNERO BORGOÑA SEMISECO",
+    "descripcion": null,
+    "precio": 35.0,
+    "imagen": "https://corporacionliderperu.com/51511-large_default/tabernero-vino-x-750-ml-semi-seco-borgona.jpg"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "PERUANO",
+    "nombre": "TABARNERO GRAN TINTO SEMISECO",
+    "descripcion": null,
+    "precio": 35.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK3VvBSx50x8JPmMX-uIIaNPyJTQ2bHfGQjVeszrn17xvyrSr4P_sQ9rk&s=10"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "PERUANO",
+    "nombre": "TABARNERO GRAN TINTO FINA RESERVA",
+    "descripcion": null,
+    "precio": 38.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfss2mYLhjVfhX4m3AL_wOouxBP4MHXz2oYleeEh8GNsuxQfdLRnwo99KW&s=10"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "PERUANO",
+    "nombre": "INTIPALKA",
+    "descripcion": null,
+    "precio": 40.0,
+    "imagen": "https://betastatic.panuts.com/wp-content/uploads/2020/10/Intipalka-Reserva-Cabernet-Sauvignon-Petit-Verdot-750-ml.jpg"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "ESPAÑOL",
+    "nombre": "MARQUES",
+    "descripcion": null,
+    "precio": 90.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwC9SCddmpXJjENu09oBYcv96nyTomjLlDgDpoyVAS4g&s"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "ESPAÑOL",
+    "nombre": "TORRES SANGRE DE TORO",
+    "descripcion": null,
+    "precio": 90.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWhoEq6Xsj0N21G2-nyCNl3T8TQR5XKcNwd5hM_nvUSTyOgLIjr0bzPK80&s=10"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "ARGENTINO",
+    "nombre": "CONTRASTE",
+    "descripcion": null,
+    "precio": 45.0,
+    "imagen": "https://media.falabella.com/tottusPE/42675994_1/w=1500,h=1500,fit=cover"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "ARGENTINO",
+    "nombre": "NAVARRO CORREA LOS ARBOLES",
+    "descripcion": null,
+    "precio": 50.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThABAClZu85giYJQiNLG1_Z57-OvbMJpLm1TW0uw-xcN1tg1jCvMIDAT96&s=10"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "ARGENTINO",
+    "nombre": "ESTANCIA MENDOZA MERLOT MALBEC",
+    "descripcion": null,
+    "precio": 50.0,
+    "imagen": "https://licoreriasunidas.pe/cdn/shop/files/Disenosintitulo_5_38266ede-075d-404e-87cb-50e44bc1068c.png?v=1728164939&width=1024"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "ARGENTINO",
+    "nombre": "POSTALES FIN DEL MUNDO",
+    "descripcion": null,
+    "precio": 80.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-DrNI0I07rhcEop0RbClVKl5BBagf4Zzq3CcJk-XA2JcrzqoZvNlRxoo&s=10"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "ARGENTINO",
+    "nombre": "LUIGUI BOSCA LA LINDA",
+    "descripcion": null,
+    "precio": 90.0,
+    "imagen": "https://media.falabella.com/falabellaPE/17532650_1/w=800,h=800,fit=pad"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "ARGENTINO",
+    "nombre": "BUENOS AIRES AMLBER RESERVA",
+    "descripcion": null,
+    "precio": 90.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcoWfDHOM-GheE4YcmVeskWhUHYhqGPu2HZnMz8VxsOGvjHcPjjviBNCEl&s=10"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "ARGENTINO",
+    "nombre": "TINTO NEGRO UCO VALLEY MALBEC",
+    "descripcion": null,
+    "precio": 140.0,
+    "imagen": "https://licoreriasunidas.pe/cdn/shop/products/vino-tinto-negro-uco-valley-malbec-botella-750ml.webp?v=1677960039"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "ARGENTINO",
+    "nombre": "EL ENEMIGO",
+    "descripcion": null,
+    "precio": 150.0,
+    "imagen": "https://licoreriasunidas.pe/cdn/shop/files/VinoELENEMIGOCabernetFrancBotella750ml.png?v=1748113220&width=1024"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "ARGENTINO",
+    "nombre": "RAMANEGRA ESTATE MALBEC",
+    "descripcion": null,
+    "precio": 150.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiyjXDAWkUcgt-CmlqyQocbuYT_ZYSaHjH3VHqWhto9A&s=10"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "ARGENTINO",
+    "nombre": "CREACIÓN",
+    "descripcion": null,
+    "precio": 150.0,
+    "imagen": "https://adv-almacendevinos.com.ar/wp-content/uploads/2022/06/CREACION-RESERVA-MALBEC.jpg"
+  },
+  {
+    "categoria": "VINOS",
+    "subcategoria": "ARGENTINO",
+    "nombre": "LUIGUI BOSCA DE SANGRE MALBEC",
+    "descripcion": null,
+    "precio": 190.0,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNGuzdo1gtQy6KkcEq4OhgE3kKlpZf7dt4ztNw3w87jZs60nGeOUgk8SAv&s=10"
+  }
+]
