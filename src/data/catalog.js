@@ -76,7 +76,9 @@ export function formatPrice(value) {
 }
 
 export function buildMenuCatalog(rawMenu) {
-  const menuItems = rawMenu.map((item, index) => {
+  const menuItems = rawMenu
+    .filter((item) => String(item.nombre || '').trim())
+    .map((item, index) => {
     const categoria = (item.categoria || 'OTROS').replace(/\s+/g, ' ').trim()
     const nombre =
       item.nombre?.trim() ||

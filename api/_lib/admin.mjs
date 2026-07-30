@@ -44,18 +44,20 @@ export function normalizeMenu(menu) {
   if (!Array.isArray(menu)) {
     throw new Error('El menú debe ser una lista de platos')
   }
-  return menu.map((item) => {
-    const precio = Number(item.precio)
-    if (Number.isNaN(precio) || precio < 0) {
-      throw new Error(`Precio inválido en: ${item.nombre || 'plato'}`)
-    }
-    return {
-      categoria: String(item.categoria || 'OTROS').trim(),
-      subcategoria: item.subcategoria ? String(item.subcategoria).trim() : null,
-      nombre: item.nombre ? String(item.nombre).trim() : null,
-      descripcion: item.descripcion ? String(item.descripcion).trim() : null,
-      precio,
-      imagen: item.imagen ? String(item.imagen).trim() : null,
-    }
-  })
+  return menu
+    .map((item) => {
+      const precio = Number(item.precio)
+      if (Number.isNaN(precio) || precio < 0) {
+        throw new Error(`Precio inválido en: ${item.nombre || 'plato'}`)
+      }
+      return {
+        categoria: String(item.categoria || 'OTROS').trim(),
+        subcategoria: item.subcategoria ? String(item.subcategoria).trim() : null,
+        nombre: item.nombre ? String(item.nombre).trim() : null,
+        descripcion: item.descripcion ? String(item.descripcion).trim() : null,
+        precio,
+        imagen: item.imagen ? String(item.imagen).trim() : null,
+      }
+    })
+    .filter((item) => item.nombre)
 }

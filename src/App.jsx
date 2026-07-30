@@ -80,7 +80,7 @@ function App() {
         .toLowerCase()
       return haystack.includes(q)
     })
-  }, [query])
+  }, [query, menuItems])
 
   const grouped = useMemo(() => {
     return categories
@@ -104,7 +104,7 @@ function App() {
         }
       })
       .filter(Boolean)
-  }, [filtered])
+  }, [filtered, categories])
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40)
@@ -136,7 +136,7 @@ function App() {
     })
 
     return () => observer.disconnect()
-  }, [query, grouped.length])
+  }, [query, grouped.length, categories])
 
   useEffect(() => {
     const chip = chipRefs.current[activeCategory]

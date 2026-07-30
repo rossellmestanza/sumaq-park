@@ -1,6 +1,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import CategoryField, { useCategoryOptions } from '../components/CategoryField'
+import SubcategoryField, {
+  menuForSave,
+  useSubcategoryOptions,
+} from '../components/SubcategoryField'
 import { BASE_CATEGORIES, BRAND, formatPrice } from '../data/catalog'
 import './Admin.css'
 
@@ -33,6 +37,108 @@ async function uploadImageApi(token, file) {
 
 function cloneMenu(menu) {
   return menu.map((item) => ({ ...item }))
+}
+
+function AdminDishCard({
+  item,
+  index,
+  categories,
+  menu,
+  uploadingIndex,
+  onUpdate,
+  onRemove,
+  onImageUpload,
+}) {
+  const subcategories = useSubcategoryOptions(menu, item.categoria)
+  const isDraft = !String(item.nombre || '').trim()
+
+  return (
+    <article className={`admin-card${isDraft ? ' admin-card--draft' : ''}`}>
+      <div className="admin-card__media">
+        {item.imagen ? (
+          <img src={item.imagen} alt="" referrerPolicy="no-referrer" />
+        ) : (
+          <div className="admin-card__empty">Sin imagen</div>
+        )}
+      </div>
+      <div className="admin-card__fields">
+        {isDraft && <p className="admin-card__hint">Escribe el nombre para guardar el plato.</p>}
+        <label>
+          Nombre
+          <input
+            value={item.nombre || ''}
+            onChange={(e) => onUpdate(index, { nombre: e.target.value })}
+            placeholder="Nombre del plato"
+          />
+        </label>
+        <label>
+          Categoría
+          <CategoryField
+            value={item.categoria || ''}
+            options={categories}
+            onChange={(categoria) =>
+              onUpdate(index, {
+                categoria,
+                subcategoria: null,
+              })
+            }
+          />
+        </label>
+        <label>
+          Subcategoría
+          <SubcategoryField
+            value={item.subcategoria || ''}
+            options={subcategories}
+            disabled={!item.categoria}
+            onChange={(subcategoria) => onUpdate(index, { subcategoria })}
+          />
+        </label>
+        <label>
+          Precio (S/)
+          <input
+            type="number"
+            min="0"
+            step="0.1"
+            value={item.precio ?? 0}
+            onChange={(e) => onUpdate(index, { precio: Number(e.target.value) })}
+          />
+        </label>
+        <label className="admin-card__wide admin-card__image">
+          Imagen
+          <div className="admin-card__image-row">
+            <input
+              value={item.imagen || ''}
+              onChange={(e) => onUpdate(index, { imagen: e.target.value })}
+              placeholder="URL de imagen o sube un archivo"
+            />
+            <label className="admin-card__upload">
+              {uploadingIndex === index ? 'Subiendo…' : 'Subir archivo'}
+              <input
+                type="file"
+                accept="image/*"
+                disabled={uploadingIndex === index}
+                onChange={(e) => {
+                  const file = e.target.files?.[0]
+                  if (file) onImageUpload(index, file)
+                  e.target.value = ''
+                }}
+              />
+            </label>
+          </div>
+        </label>
+        <div className="admin-card__meta">
+          <span>{formatPrice(item.precio)}</span>
+          <button
+            type="button"
+            className="admin-btn admin-btn--danger"
+            onClick={() => onRemove(index)}
+          >
+            Eliminar
+          </button>
+        </div>
+      </div>
+    </article>
+  )
 }
 
 export default function Admin() {
@@ -132,6 +238,7 @@ export default function Admin() {
   const persistMenu = useCallback(
     async (nextMenu) => {
       if (!token) return
+      const validMenu = menuForSave(nextMenu)
       setSaving(true)
       setError('')
       try {
@@ -141,7 +248,7 @@ export default function Admin() {
             'Content-Type': 'application/json',
             Authorization: `Bearer ${token}`,
           },
-          body: JSON.stringify({ menu: nextMenu }),
+          body: JSON.stringify({ menu: validMenu }),
         })
         const data = await res.json()
         if (!res.ok) {
@@ -162,6 +269,7 @@ export default function Admin() {
   const scheduleSave = useCallback(
     (nextMenu) => {
       if (!menuLoadedRef.current) return
+      if (!menuForSave(nextMenu).length) return
       clearTimeout(saveTimeoutRef.current)
       saveTimeoutRef.current = window.setTimeout(() => {
         persistMenu(nextMenu)
@@ -218,21 +326,19 @@ export default function Admin() {
   }
 
   const addItem = () => {
-    setMenu((prev) => {
-      const next = [
-        {
-          categoria: categoryFilter === 'TODAS' ? 'CALDOS' : categoryFilter,
-          subcategoria: null,
-          nombre: '',
-          descripcion: null,
-          precio: 0,
-          imagen: '',
-        },
-        ...prev,
-      ]
-      scheduleSave(next)
-      return next
-    })
+    setMenu((prev) => [
+      {
+        categoria: categoryFilter === 'TODAS' ? 'CALDOS' : categoryFilter,
+        subcategoria: null,
+        nombre: '',
+        descripcion: null,
+        precio: 0,
+        imagen: '',
+      },
+      ...prev,
+    ])
+    setStatus('')
+    setError('')
   }
 
   const save = () => {
@@ -336,78 +442,17 @@ export default function Admin() {
 
       <div className="admin-list">
         {filtered.map(({ item, index }) => (
-          <article key={index} className="admin-card">
-            <div className="admin-card__media">
-              {item.imagen ? (
-                <img src={item.imagen} alt="" referrerPolicy="no-referrer" />
-              ) : (
-                <div className="admin-card__empty">Sin imagen</div>
-              )}
-            </div>
-            <div className="admin-card__fields">
-              <label>
-                Nombre
-                <input
-                  value={item.nombre || ''}
-                  onChange={(e) => updateItem(index, { nombre: e.target.value })}
-                  placeholder="Nombre del plato"
-                />
-              </label>
-              <label>
-                Categoría
-                <CategoryField
-                  value={item.categoria || ''}
-                  options={categories}
-                  onChange={(categoria) => updateItem(index, { categoria })}
-                />
-              </label>
-              <label>
-                Precio (S/)
-                <input
-                  type="number"
-                  min="0"
-                  step="0.1"
-                  value={item.precio ?? 0}
-                  onChange={(e) =>
-                    updateItem(index, { precio: Number(e.target.value) })
-                  }
-                />
-              </label>
-              <label className="admin-card__wide admin-card__image">
-                Imagen
-                <div className="admin-card__image-row">
-                  <input
-                    value={item.imagen || ''}
-                    onChange={(e) => updateItem(index, { imagen: e.target.value })}
-                    placeholder="URL de imagen o sube un archivo"
-                  />
-                  <label className="admin-card__upload">
-                    {uploadingIndex === index ? 'Subiendo…' : 'Subir archivo'}
-                    <input
-                      type="file"
-                      accept="image/*"
-                      disabled={uploadingIndex === index}
-                      onChange={(e) => {
-                        const file = e.target.files?.[0]
-                        if (file) handleImageUpload(index, file)
-                        e.target.value = ''
-                      }}
-                    />
-                  </label>
-                </div>
-              </label>
-              <div className="admin-card__meta">
-                <span>{formatPrice(item.precio)}</span>
-                <button
-                  type="button"
-                  className="admin-btn admin-btn--danger"
-                  onClick={() => removeItem(index)}
-                >
-                  Eliminar
-                </button>
-              </div>
-            </div>
-          </article>
+          <AdminDishCard
+            key={index}
+            item={item}
+            index={index}
+            categories={categories}
+            menu={menu}
+            uploadingIndex={uploadingIndex}
+            onUpdate={updateItem}
+            onRemove={removeItem}
+            onImageUpload={handleImageUpload}
+          />
         ))}
       </div>
     </div>
