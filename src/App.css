@@ -1,3 +1,16 @@
+.menu-loading {
+  position: fixed;
+  top: 0.75rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  padding: 0.45rem 0.9rem;
+  background: rgba(109, 24, 49, 0.92);
+  color: #f2ebdf;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+}
+
 .app {
   position: relative;
   min-height: 100vh;

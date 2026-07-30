@@ -1,9 +1,9 @@
 import {
   getConfig,
   normalizeMenu,
-  saveMenuGitHub,
   verifyToken,
 } from './_lib/admin.mjs'
+import { saveMenuToDb } from './_lib/mongo.mjs'
 
 function send(res, status, data) {
   res.statusCode = status
@@ -41,13 +41,12 @@ export default async function handler(req, res) {
 
     const body = await readBody(req)
     const menu = normalizeMenu(body.menu)
-    const result = await saveMenuGitHub(config, menu)
+    const result = await saveMenuToDb(menu, process.env)
 
     return send(res, 200, {
       ok: true,
       ...result,
-      message:
-        'Menú guardado en GitHub. Vercel actualizará la carta en 1–2 minutos.',
+      message: 'Menú guardado en MongoDB. La carta se actualiza al instante.',
     })
   } catch (error) {
     return send(res, 500, { error: error.message || 'No se pudo guardar' })

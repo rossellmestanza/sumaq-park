@@ -1,4 +1,4 @@
-import rawMenu from './menu.json'
+import fallbackMenu from './menu.json'
 
 const CATEGORY_LABELS = {
   PICARONES: 'Picarones',
@@ -75,35 +75,40 @@ export function formatPrice(value) {
   return `S/ ${formatted}`
 }
 
-export const menuItems = rawMenu.map((item, index) => {
-  const categoria = (item.categoria || 'OTROS').replace(/\s+/g, ' ').trim()
-  const nombre =
-    item.nombre?.trim() ||
-    item.descripcion?.split(/[,.]/)[0]?.trim() ||
-    CATEGORY_LABELS[categoria] ||
-    categoria
+export function buildMenuCatalog(rawMenu) {
+  const menuItems = rawMenu.map((item, index) => {
+    const categoria = (item.categoria || 'OTROS').replace(/\s+/g, ' ').trim()
+    const nombre =
+      item.nombre?.trim() ||
+      item.descripcion?.split(/[,.]/)[0]?.trim() ||
+      CATEGORY_LABELS[categoria] ||
+      categoria
 
-  return {
-    id: `plato-${index + 1}`,
-    categoria,
-    categoriaLabel: CATEGORY_LABELS[categoria] || titleCase(categoria),
-    subcategoria: formatSubcategory(item.subcategoria),
-    nombre: titleCase(nombre),
-    descripcion: item.descripcion?.trim() || null,
-    precio: item.precio,
-    imagen: item.imagen || null,
-  }
-})
+    return {
+      id: `plato-${index + 1}`,
+      categoria,
+      categoriaLabel: CATEGORY_LABELS[categoria] || titleCase(categoria),
+      subcategoria: formatSubcategory(item.subcategoria),
+      nombre: titleCase(nombre),
+      descripcion: item.descripcion?.trim() || null,
+      precio: item.precio,
+      imagen: item.imagen || null,
+    }
+  })
 
-const presentCategories = [...new Set(menuItems.map((i) => i.categoria))]
+  const presentCategories = [...new Set(menuItems.map((i) => i.categoria))]
+  const categories = [
+    ...CATEGORY_ORDER.filter((c) => presentCategories.includes(c)),
+    ...presentCategories.filter((c) => !CATEGORY_ORDER.includes(c)),
+  ].map((id) => ({
+    id,
+    label: CATEGORY_LABELS[id] || titleCase(id),
+  }))
 
-export const categories = [
-  ...CATEGORY_ORDER.filter((c) => presentCategories.includes(c)),
-  ...presentCategories.filter((c) => !CATEGORY_ORDER.includes(c)),
-].map((id) => ({
-  id,
-  label: CATEGORY_LABELS[id] || titleCase(id),
-}))
+  return { menuItems, categories }
+}
+
+export const fallbackCatalog = buildMenuCatalog(fallbackMenu)
 
 export const BRAND = {
   name: 'Sumaq Park',

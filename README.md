@@ -1,6 +1,6 @@
 # Sumaq Park · Carta digital
 
-Menú digital **instalable (PWA)** de **Sumaq Park** (Huancayo), en español, con precios en soles (S/) y pedidos por WhatsApp.
+Menú digital **instalable (PWA)** con pedidos por WhatsApp y panel admin con **MongoDB Atlas**.
 
 ## Desarrollo
 
@@ -9,44 +9,50 @@ npm install
 npm run dev
 ```
 
+## MongoDB Atlas (configuración)
+
+1. En [MongoDB Atlas](https://cloud.mongodb.com), abre tu clúster y pulsa **Conectar**.
+2. Elige **Drivers** → copia la cadena de conexión.
+3. Crea un usuario de base de datos (Database Access).
+4. En **Network Access**, agrega `0.0.0.0/0` (permite Vercel) o la IP de tu PC para pruebas.
+5. Pega la URI en `.env`:
+
+```env
+MONGODB_URI=mongodb+srv://usuario:password@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
+MONGODB_DB=sumaqpark
+```
+
+6. Carga la carta inicial:
+
+```bash
+npm run seed:mongo
+```
+
+## Vercel (producción)
+
+En **Settings → Environment Variables** agrega:
+
+```env
+MONGODB_URI=...
+MONGODB_DB=sumaqpark
+ADMIN_USER=sumaq
+ADMIN_PASS=ParkAdmin26
+ADMIN_SECRET=cambia-este-secreto
+```
+
+Luego ejecuta `npm run seed:mongo` una vez desde tu PC (con la misma URI) o sube la carta desde `/admin`.
+
+## Panel admin
+
+- URL: `/admin`
+- Usuario: `sumaq`
+- Contraseña: `ParkAdmin26`
+
+Edita precios, URLs de imagen, agrega o elimina platos. Al guardar, se actualiza **MongoDB** y la carta cambia al instante (sin redeploy).
+
 ## Producción
 
 ```bash
 npm run build
 npm run preview
 ```
-
-## PWA e instalación
-
-La app se puede instalar en el celular (Añadir a pantalla de inicio). Usa el logo de Sumaq Park como icono.
-
-## Panel admin
-
-Abre `/admin` para editar precios, URLs de imagen, agregar o eliminar platos.
-
-Credenciales por defecto:
-
-- Usuario: `sumaq`
-- Contraseña: `ParkAdmin26`
-
-### Cómo se guarda en el código
-
-- **En local (`npm run dev`)**: al pulsar “Guardar” se escribe `src/data/menu.json`.
-- **En Vercel**: necesita un `GITHUB_TOKEN` (permiso `repo` o contents:write). El panel hace commit a GitHub y Vercel redeploya.
-
-Variables en Vercel → Settings → Environment Variables:
-
-```env
-ADMIN_USER=sumaq
-ADMIN_PASS=ParkAdmin26
-ADMIN_SECRET=cambia-este-secreto
-GITHUB_TOKEN=ghp_xxx
-GITHUB_OWNER=rossellmestanza
-GITHUB_REPO=sumaq-park
-```
-
-## Preview al compartir en WhatsApp
-
-Las meta tags apuntan a `https://sumaq-park.vercel.app/og-image.jpg`.
-
-La carta se importa desde `src/data/menu.json`.

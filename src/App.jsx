@@ -1,10 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import {
-  BRAND,
-  categories,
-  formatPrice,
-  menuItems,
-} from './data/catalog'
+import { BRAND, formatPrice } from './data/catalog'
+import { useMenu } from './hooks/useMenu'
 import { buildWhatsAppUrl, cartTotals } from './lib/whatsapp'
 import InstallPrompt from './components/InstallPrompt'
 import './App.css'
@@ -41,7 +37,8 @@ const emptyCustomer = {
 }
 
 function App() {
-  const [activeCategory, setActiveCategory] = useState(categories[0]?.id ?? '')
+  const { menuItems, categories, loading } = useMenu()
+  const [activeCategory, setActiveCategory] = useState('')
   const [query, setQuery] = useState('')
   const [selected, setSelected] = useState(null)
   const [qty, setQty] = useState(1)
@@ -61,6 +58,12 @@ function App() {
     () => cartTotals(cart),
     [cart],
   )
+
+  useEffect(() => {
+    if (categories.length && !activeCategory) {
+      setActiveCategory(categories[0].id)
+    }
+  }, [categories, activeCategory])
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -236,6 +239,11 @@ function App() {
 
   return (
     <div className="app">
+      {loading && (
+        <div className="menu-loading" aria-live="polite">
+          Cargando carta…
+        </div>
+      )}
       <div
         className="atmosphere"
         aria-hidden="true"

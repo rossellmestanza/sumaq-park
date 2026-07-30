@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import rawMenu from '../data/menu.json'
 import { BRAND, formatPrice } from '../data/catalog'
 import './Admin.css'
 
@@ -17,7 +16,8 @@ export default function Admin() {
   const [loginError, setLoginError] = useState('')
   const [loggingIn, setLoggingIn] = useState(false)
 
-  const [menu, setMenu] = useState(() => cloneMenu(rawMenu))
+  const [menu, setMenu] = useState([])
+  const [loadingMenu, setLoadingMenu] = useState(false)
   const [query, setQuery] = useState('')
   const [categoryFilter, setCategoryFilter] = useState('TODAS')
   const [status, setStatus] = useState('')
@@ -48,6 +48,29 @@ export default function Admin() {
   useEffect(() => {
     document.title = 'Admin | Sumaq Park'
   }, [])
+
+  useEffect(() => {
+    if (!token) return undefined
+    let cancelled = false
+    const load = async () => {
+      setLoadingMenu(true)
+      setError('')
+      try {
+        const res = await fetch('/api/menu')
+        const data = await res.json()
+        if (!res.ok) throw new Error(data.error || 'No se pudo cargar la carta')
+        if (!cancelled) setMenu(cloneMenu(data.menu))
+      } catch (err) {
+        if (!cancelled) setError(err.message)
+      } finally {
+        if (!cancelled) setLoadingMenu(false)
+      }
+    }
+    load()
+    return () => {
+      cancelled = true
+    }
+  }, [token])
 
   const login = async (e) => {
     e.preventDefault()
@@ -174,7 +197,7 @@ export default function Admin() {
       <header className="admin-top">
         <div>
           <h1>Admin · Sumaq Park</h1>
-          <p>{menu.length} platos · los cambios se guardan en el código</p>
+          <p>{menu.length} platos · los cambios se guardan en MongoDB</p>
         </div>
         <div className="admin-top__actions">
           <Link to="/" className="admin-btn admin-btn--ghost">
@@ -189,7 +212,7 @@ export default function Admin() {
             onClick={save}
             disabled={saving}
           >
-            {saving ? 'Guardando…' : 'Guardar en el código'}
+            {saving ? 'Guardando…' : 'Guardar en MongoDB'}
           </button>
         </div>
       </header>
@@ -218,6 +241,7 @@ export default function Admin() {
         </button>
       </div>
 
+      {loadingMenu && <p className="admin-msg">Cargando carta…</p>}
       {status && <p className="admin-msg admin-msg--ok">{status}</p>}
       {error && <p className="admin-msg admin-msg--error">{error}</p>}
 
