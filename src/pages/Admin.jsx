@@ -1,9 +1,35 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { BRAND, formatPrice } from '../data/catalog'
+import CategoryField, { useCategoryOptions } from '../components/CategoryField'
+import { BASE_CATEGORIES, BRAND, formatPrice } from '../data/catalog'
 import './Admin.css'
 
 const TOKEN_KEY = 'sumaq-admin-token'
+
+async function uploadImageApi(token, file) {
+  const dataUrl = await new Promise((resolve, reject) => {
+    const reader = new FileReader()
+    reader.onload = () => resolve(reader.result)
+    reader.onerror = () => reject(new Error('No se pudo leer el archivo'))
+    reader.readAsDataURL(file)
+  })
+  const base64 = dataUrl.split(',')[1]
+  const res = await fetch('/api/upload-image', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${token}`,
+    },
+    body: JSON.stringify({
+      filename: file.name,
+      contentType: file.type,
+      data: base64,
+    }),
+  })
+  const data = await res.json().catch(() => ({}))
+  if (!res.ok) throw new Error(data.error || 'No se pudo subir la imagen')
+  return data.url
+}
 
 function cloneMenu(menu) {
   return menu.map((item) => ({ ...item }))
@@ -23,10 +49,9 @@ export default function Admin() {
   const [status, setStatus] = useState('')
   const [error, setError] = useState('')
   const [saving, setSaving] = useState(false)
+  const [uploadingIndex, setUploadingIndex] = useState(null)
 
-  const categories = useMemo(() => {
-    return [...new Set(menu.map((i) => i.categoria).filter(Boolean))].sort()
-  }, [menu])
+  const categories = useCategoryOptions(menu, BASE_CATEGORIES)
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -104,6 +129,26 @@ export default function Admin() {
     )
     setStatus('')
     setError('')
+  }
+
+  const handleImageUpload = async (index, file) => {
+    if (!file || !token) return
+    if (file.size > 2 * 1024 * 1024) {
+      setError('La imagen no puede superar 2 MB')
+      return
+    }
+    setUploadingIndex(index)
+    setError('')
+    setStatus('')
+    try {
+      const url = await uploadImageApi(token, file)
+      updateItem(index, { imagen: url })
+      setStatus('Imagen subida. Recuerda guardar en MongoDB.')
+    } catch (err) {
+      setError(err.message)
+    } finally {
+      setUploadingIndex(null)
+    }
   }
 
   const removeItem = (index) => {
@@ -265,9 +310,10 @@ export default function Admin() {
               </label>
               <label>
                 Categoría
-                <input
+                <CategoryField
                   value={item.categoria || ''}
-                  onChange={(e) => updateItem(index, { categoria: e.target.value })}
+                  options={categories}
+                  onChange={(categoria) => updateItem(index, { categoria })}
                 />
               </label>
               <label>
@@ -282,13 +328,28 @@ export default function Admin() {
                   }
                 />
               </label>
-              <label className="admin-card__wide">
-                URL de imagen
-                <input
-                  value={item.imagen || ''}
-                  onChange={(e) => updateItem(index, { imagen: e.target.value })}
-                  placeholder="https://..."
-                />
+              <label className="admin-card__wide admin-card__image">
+                Imagen
+                <div className="admin-card__image-row">
+                  <input
+                    value={item.imagen || ''}
+                    onChange={(e) => updateItem(index, { imagen: e.target.value })}
+                    placeholder="URL de imagen o sube un archivo"
+                  />
+                  <label className="admin-card__upload">
+                    {uploadingIndex === index ? 'Subiendo…' : 'Subir archivo'}
+                    <input
+                      type="file"
+                      accept="image/*"
+                      disabled={uploadingIndex === index}
+                      onChange={(e) => {
+                        const file = e.target.files?.[0]
+                        if (file) handleImageUpload(index, file)
+                        e.target.value = ''
+                      }}
+                    />
+                  </label>
+                </div>
               </label>
               <div className="admin-card__meta">
                 <span>{formatPrice(item.precio)}</span>

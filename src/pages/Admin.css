@@ -52,12 +52,57 @@
 .admin-login input,
 .admin-toolbar input,
 .admin-toolbar select,
-.admin-card input {
+.admin-card input,
+.admin-card select,
+.category-field select {
   width: 100%;
   border: 1px solid rgba(109, 24, 49, 0.18);
   background: #fff;
   padding: 0.7rem 0.8rem;
   font: inherit;
+}
+
+.admin-card__image-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.admin-card__image-row > input:not([type='file']) {
+  flex: 1;
+  min-width: 12rem;
+}
+
+.admin-card__upload {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 0.85rem;
+  background: #f2ebdf;
+  border: 1px dashed rgba(109, 24, 49, 0.35);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #6d1831;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.admin-card__upload input {
+  display: none;
+}
+
+.admin-card__upload:hover {
+  background: #e8dfd0;
+}
+
+.category-field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.category-field__new {
+  font-size: 0.85rem;
 }
 
 .admin-btn {

@@ -110,6 +110,8 @@ export function buildMenuCatalog(rawMenu) {
 
 export const fallbackCatalog = buildMenuCatalog(fallbackMenu)
 
+export const BASE_CATEGORIES = CATEGORY_ORDER
+
 export const BRAND = {
   name: 'Sumaq Park',
   slogan: 'ANTICUCHOS, PICARONES Y PARRILLAS',
