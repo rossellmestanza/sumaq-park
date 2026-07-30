@@ -3,10 +3,12 @@ import { useMemo, useState } from 'react'
 const NEW_OPTION = '__NUEVA__'
 
 export default function CategoryField({ value, options, onChange }) {
-  const known = options.includes(value)
-  const [creating, setCreating] = useState(!known && Boolean(value))
+  const inOptions = Boolean(value && options.includes(value))
+  const [creating, setCreating] = useState(() => Boolean(value) && !inOptions)
 
-  const selectValue = creating ? NEW_OPTION : value || ''
+  const showNewInput = creating
+
+  const selectValue = showNewInput ? NEW_OPTION : value || ''
 
   return (
     <div className="category-field">
@@ -34,13 +36,12 @@ export default function CategoryField({ value, options, onChange }) {
         <option value={NEW_OPTION}>+ Crear categoría nueva</option>
       </select>
 
-      {creating && (
+      {showNewInput && (
         <input
           className="category-field__new"
           value={value || ''}
           onChange={(e) => onChange(e.target.value.toUpperCase())}
           placeholder="Ej. POSTRES, BEBIDAS…"
-          autoFocus
         />
       )}
     </div>

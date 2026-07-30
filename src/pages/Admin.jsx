@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import CategoryField, { useCategoryOptions } from '../components/CategoryField'
 import { BASE_CATEGORIES, BRAND, formatPrice } from '../data/catalog'
@@ -51,6 +51,9 @@ export default function Admin() {
   const [saving, setSaving] = useState(false)
   const [uploadingIndex, setUploadingIndex] = useState(null)
 
+  const menuLoadedRef = useRef(false)
+  const saveTimeoutRef = useRef(null)
+
   const categories = useCategoryOptions(menu, BASE_CATEGORIES)
 
   const filtered = useMemo(() => {
@@ -84,7 +87,10 @@ export default function Admin() {
         const res = await fetch('/api/menu')
         const data = await res.json()
         if (!res.ok) throw new Error(data.error || 'No se pudo cargar la carta')
-        if (!cancelled) setMenu(cloneMenu(data.menu))
+        if (!cancelled) {
+          setMenu(cloneMenu(data.menu))
+          menuLoadedRef.current = true
+        }
       } catch (err) {
         if (!cancelled) setError(err.message)
       } finally {
@@ -123,10 +129,60 @@ export default function Admin() {
     setToken('')
   }
 
+  const persistMenu = useCallback(
+    async (nextMenu) => {
+      if (!token) return
+      setSaving(true)
+      setError('')
+      try {
+        const res = await fetch('/api/save-menu', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${token}`,
+          },
+          body: JSON.stringify({ menu: nextMenu }),
+        })
+        const data = await res.json()
+        if (!res.ok) {
+          if (res.status === 401) logout()
+          throw new Error(data.error || 'No se pudo guardar')
+        }
+        setStatus('Guardado')
+        window.setTimeout(() => setStatus(''), 2000)
+      } catch (err) {
+        setError(err.message)
+      } finally {
+        setSaving(false)
+      }
+    },
+    [token],
+  )
+
+  const scheduleSave = useCallback(
+    (nextMenu) => {
+      if (!menuLoadedRef.current) return
+      clearTimeout(saveTimeoutRef.current)
+      saveTimeoutRef.current = window.setTimeout(() => {
+        persistMenu(nextMenu)
+      }, 800)
+    },
+    [persistMenu],
+  )
+
+  useEffect(
+    () => () => {
+      clearTimeout(saveTimeoutRef.current)
+    },
+    [],
+  )
+
   const updateItem = (index, patch) => {
-    setMenu((prev) =>
-      prev.map((item, i) => (i === index ? { ...item, ...patch } : item)),
-    )
+    setMenu((prev) => {
+      const next = prev.map((item, i) => (i === index ? { ...item, ...patch } : item))
+      scheduleSave(next)
+      return next
+    })
     setStatus('')
     setError('')
   }
@@ -143,7 +199,6 @@ export default function Admin() {
     try {
       const url = await uploadImageApi(token, file)
       updateItem(index, { imagen: url })
-      setStatus('Imagen subida. Recuerda guardar en MongoDB.')
     } catch (err) {
       setError(err.message)
     } finally {
@@ -153,50 +208,36 @@ export default function Admin() {
 
   const removeItem = (index) => {
     if (!confirm('¿Eliminar este plato de la carta?')) return
-    setMenu((prev) => prev.filter((_, i) => i !== index))
+    setMenu((prev) => {
+      const next = prev.filter((_, i) => i !== index)
+      scheduleSave(next)
+      return next
+    })
     setStatus('')
     setError('')
   }
 
   const addItem = () => {
-    setMenu((prev) => [
-      {
-        categoria: categoryFilter === 'TODAS' ? 'CALDOS' : categoryFilter,
-        subcategoria: null,
-        nombre: 'NUEVO PLATO',
-        descripcion: null,
-        precio: 0,
-        imagen: '',
-      },
-      ...prev,
-    ])
-    setQuery('NUEVO PLATO')
+    setMenu((prev) => {
+      const next = [
+        {
+          categoria: categoryFilter === 'TODAS' ? 'CALDOS' : categoryFilter,
+          subcategoria: null,
+          nombre: '',
+          descripcion: null,
+          precio: 0,
+          imagen: '',
+        },
+        ...prev,
+      ]
+      scheduleSave(next)
+      return next
+    })
   }
 
-  const save = async () => {
-    setSaving(true)
-    setError('')
-    setStatus('')
-    try {
-      const res = await fetch('/api/save-menu', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${token}`,
-        },
-        body: JSON.stringify({ menu }),
-      })
-      const data = await res.json()
-      if (!res.ok) {
-        if (res.status === 401) logout()
-        throw new Error(data.error || 'No se pudo guardar')
-      }
-      setStatus(data.message || 'Guardado correctamente')
-    } catch (err) {
-      setError(err.message)
-    } finally {
-      setSaving(false)
-    }
+  const save = () => {
+    clearTimeout(saveTimeoutRef.current)
+    persistMenu(menu)
   }
 
   if (!token) {
@@ -242,7 +283,10 @@ export default function Admin() {
       <header className="admin-top">
         <div>
           <h1>Admin · Sumaq Park</h1>
-          <p>{menu.length} platos · los cambios se guardan en MongoDB</p>
+          <p>
+            {menu.length} platos
+            {saving ? ' · Guardando…' : ''}
+          </p>
         </div>
         <div className="admin-top__actions">
           <Link to="/" className="admin-btn admin-btn--ghost">
@@ -257,7 +301,7 @@ export default function Admin() {
             onClick={save}
             disabled={saving}
           >
-            {saving ? 'Guardando…' : 'Guardar en MongoDB'}
+            {saving ? 'Guardando…' : 'Guardar'}
           </button>
         </div>
       </header>
@@ -292,7 +336,7 @@ export default function Admin() {
 
       <div className="admin-list">
         {filtered.map(({ item, index }) => (
-          <article key={`${index}-${item.nombre}`} className="admin-card">
+          <article key={index} className="admin-card">
             <div className="admin-card__media">
               {item.imagen ? (
                 <img src={item.imagen} alt="" referrerPolicy="no-referrer" />
@@ -306,6 +350,7 @@ export default function Admin() {
                 <input
                   value={item.nombre || ''}
                   onChange={(e) => updateItem(index, { nombre: e.target.value })}
+                  placeholder="Nombre del plato"
                 />
               </label>
               <label>
