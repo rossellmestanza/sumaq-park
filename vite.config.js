@@ -1,10 +1,16 @@
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
+import { adminDevPlugin } from './server/adminDevPlugin.js'
+
+const rootDir = path.dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
   plugins: [
     react(),
+    adminDevPlugin(rootDir),
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: [
@@ -60,6 +66,7 @@ export default defineConfig({
         ],
       },
       workbox: {
+        navigateFallback: 'index.html',
         globPatterns: ['**/*.{js,css,html,ico,png,svg,jpg,jpeg,webp,woff2}'],
         globIgnores: ['brand/pages/**', 'brand/extracted/**'],
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
@@ -85,4 +92,3 @@ export default defineConfig({
     }),
   ],
 })
-
